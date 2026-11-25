@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "application": "portfolio",
+  "environment": "production",
+  "image": "ghcr.io/gabrielcilico/cilico-os-portfolio@sha256:96d13fd4ebea2a0eb77cb17efd49e80a32299fc072f167b28dbda7ba10a2439a",
+  "revision": "943cccea02f358d87645629d51e4f1be7ad7d51e",
+  "run": 45603986847,
+  "sequence": 1,
+  "issuedAt": "2026-11-25T21:33:15Z",
+  "expiresAt": "2026-11-25T23:03:15Z",
+  "signer": "cilico-portfolio-production"
+}
