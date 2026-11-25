@@ -1,0 +1,1 @@
+{"schema":1,"application":"portfolio","environment":"hyperv-lab","image":"ghcr.io/gabrielcilico/cilico-os-portfolio@sha256:96d13fd4ebea2a0eb77cb17efd49e80a32299fc072f167b28dbda7ba10a2439a","revision":"943cccea02f358d87645629d51e4f1be7ad7d51e","run":1,"sequence":9,"issuedAt":"2026-11-25T14:13:37Z","expiresAt":"2026-11-26T13:14:37Z","signer":"cilico-portfolio-lab"}
