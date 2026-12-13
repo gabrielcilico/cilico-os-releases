@@ -1,18 +1,27 @@
-# CilicoOS v0.1.0-drill (QA sequence 2)
+# CilicoOS v0.1.0 (QA sequence 3)
 
-- Revision: `390be3d4ee8f2b277fe68e57a685c78921ba9d6d`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0-drill`, run 49143707487
-- Since: `ad5fc54f3018d46823d31a7e94c7dceba8484d0f`
+- Revision: `3c5d5543da2d33b5e9eebc3e1e11539678c85e3f`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49147548917
+- Since: `56e3f2e3b7d135fee0c4ce6b3662e5ed8e3c1f16`
 
 ## Pull requests
 
-- (none)
+- #25 [INF-20] QA deploy: image pruning and operator transport
+- #22 [INF-20] Release CI, QA packaging and signed QA deploy
+- #18 [CIL-104] Agenda: compromissos do dia local
+- #17 [CIL-100] Agenda: appointments with local time zone
 
 ## Commits
 
-- test(infra): QA rollback drill with an unhealthy web image (`390be3d`)
+- feat(infra): prune old QA images and document operator image transport (`77af8cf`)
+- fix(infra): avoid bytecode caches in the deployment kit (`6a6c677`)
+- fix(infra): retry unavailable QA images without consuming the authorization (`cdb27c5`)
+- feat(infra): add release CI, QA packaging and signed QA deploy (`d5ad2e3`)
+- style(assistant): format appointment day tests (`fcc10c8`)
+- feat(assistant): select appointments by local day (`9a41b74`)
+- feat(assistant): add appointments with local time zone and JSON round trip (`e193ce6`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:271e75fa7e70c93b4cfda4a6cf011906f0c6b791a5bd0397c5582416e3455439`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:e77780a59d01bda1991cf8143f8d2c92b6050adc2df2b9e222ef4b47994126dc`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:e43cf6a7e3c8f24fd772449c2a6d47c6ad1e93ff0d27279f4a4350734040195a`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:cd660a94106db3dd271b13d52ea55c9a0579692af8849aba818e89d5a9b714c1`
