@@ -1,18 +1,18 @@
-# CilicoOS v0.1.0 (QA sequence 4)
+# CilicoOS v0.1.0 (QA sequence 5)
 
-- Revision: `a03b15a98c5fb0ebb5cd5980cd203eb3a0743bac`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49148276796
-- Since: `3c5d5543da2d33b5e9eebc3e1e11539678c85e3f`
+- Revision: `c58a811b006efafa3aca94361a74921a9c568c44`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49153500621
+- Since: `a03b15a98c5fb0ebb5cd5980cd203eb3a0743bac`
 
 ## Pull requests
 
-- #26 [INF-20] QA router: confirm switch after workers drain
+- (none)
 
 ## Commits
 
-- fix(infra): wait for draining router workers before confirming a switch (`8d3ff81`)
+- [COS-28] API: rota da agenda do dia (#21) (`c58a811`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:af2a7db838d2b51c30c620abb96e060ce667bcae9e61637112ec154f68b9eb6d`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:115983f84d2da41eb8be1dd7d88758c1888e315b5469a4b9889a5937fc89e17e`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:1319d46d4742cb5e371a6d9713c8d02c1516cd2cc6eca68ac35de03b618afb7f`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:ff7703d242d31b05b5842dcedacb95d3db4e4d3be3f902ffdfc8ef0f20f10738`
