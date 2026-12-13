@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "product": "cilico-os",
+  "environment": "qa",
+  "release": "v0.1.0",
+  "revision": "ad5fc54f3018d46823d31a7e94c7dceba8484d0f",
+  "repository": "gabrielcilico/cilico-os-mirror",
+  "ref": "refs/heads/release/v0.1.0",
+  "run": 49142643600,
+  "sequence": 1,
+  "issuedAt": "2026-12-13T17:50:49Z",
+  "expiresAt": "2026-12-14T05:50:49Z",
+  "signer": "cilico-os-qa-ci",
+  "apps": {
+    "api": "ghcr.io/gabrielcilico/cilico-os-api@sha256:b405fdd1b33c0ccd92d84fe4cee7ceeb5177545609c903ab4b8819aa471e9984",
+    "web": "ghcr.io/gabrielcilico/cilico-os-web@sha256:158c6ba44d088582f9d6abb2bfba77acff473bd2a56f61b99a0737bb3a31fc6d"
+  },
+  "changelog": "sha256:a2d0bcace834d1ac04609f572a59351ab5254f88e5ba6fc76aaa29290a23925b"
+}
