@@ -3,17 +3,17 @@
   "product": "cilico-os",
   "environment": "qa",
   "release": "v0.1.0",
-  "revision": "3c5d5543da2d33b5e9eebc3e1e11539678c85e3f",
+  "revision": "a03b15a98c5fb0ebb5cd5980cd203eb3a0743bac",
   "repository": "gabrielcilico/cilico-os-mirror",
   "ref": "refs/heads/release/v0.1.0",
-  "run": 49147548917,
-  "sequence": 3,
-  "issuedAt": "2026-12-13T18:36:07Z",
-  "expiresAt": "2026-12-14T06:36:07Z",
+  "run": 49148276796,
+  "sequence": 4,
+  "issuedAt": "2026-12-13T18:44:10Z",
+  "expiresAt": "2026-12-14T06:44:10Z",
   "signer": "cilico-os-qa-ci",
   "apps": {
-    "api": "ghcr.io/gabrielcilico/cilico-os-api@sha256:e43cf6a7e3c8f24fd772449c2a6d47c6ad1e93ff0d27279f4a4350734040195a",
-    "web": "ghcr.io/gabrielcilico/cilico-os-web@sha256:cd660a94106db3dd271b13d52ea55c9a0579692af8849aba818e89d5a9b714c1"
+    "api": "ghcr.io/gabrielcilico/cilico-os-api@sha256:af2a7db838d2b51c30c620abb96e060ce667bcae9e61637112ec154f68b9eb6d",
+    "web": "ghcr.io/gabrielcilico/cilico-os-web@sha256:115983f84d2da41eb8be1dd7d88758c1888e315b5469a4b9889a5937fc89e17e"
   },
-  "changelog": "sha256:1fe182dd5d0d593cdc0cc400fbd2ba3144fec8e2ca071fcb87671b51e4ebea71"
+  "changelog": "sha256:35bdead879f2603b638378a44d7d8d66566953e4019ff9c9461ef57cd6e918c4"
 }
