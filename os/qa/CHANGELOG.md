@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 5)
+# CilicoOS v0.1.0 (QA sequence 6)
 
-- Revision: `c58a811b006efafa3aca94361a74921a9c568c44`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49153500621
-- Since: `a03b15a98c5fb0ebb5cd5980cd203eb3a0743bac`
+- Revision: `af23b4561d9f82ae6e112325b3646cc0e760ebd0`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49281787624
+- Since: `c58a811b006efafa3aca94361a74921a9c568c44`
 
 ## Pull requests
 
@@ -10,9 +10,9 @@
 
 ## Commits
 
-- [COS-28] API: rota da agenda do dia (#21) (`c58a811`)
+- [COS-27] Agenda no fuso do usuário e testes em dois fusos (COS-26) (#29) (`af23b45`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:1319d46d4742cb5e371a6d9713c8d02c1516cd2cc6eca68ac35de03b618afb7f`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:ff7703d242d31b05b5842dcedacb95d3db4e4d3be3f902ffdfc8ef0f20f10738`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:3457439a5381f0088950ccc71dc3a8f280b3a0d63ec8fb26ba2c026790c8addd`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:4c095f3a3a2cff2e907a6e176f3ac1874d756eba46f5f5b74e5b881e04f177b1`
