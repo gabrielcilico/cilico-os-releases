@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 9)
+# CilicoOS v0.1.0 (QA sequence 10)
 
-- Revision: `f6fdb1837cd4e6a2517704b70c931f819ded4445`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49336588669
-- Since: `a5f9f5558639f1ef7117d63b01e6b9fb4dbc994c`
+- Revision: `6caeacbccb5e77ae20de19fd24acd64c033066fa`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49383643572
+- Since: `f6fdb1837cd4e6a2517704b70c931f819ded4445`
 
 ## Pull requests
 
@@ -10,9 +10,9 @@
 
 ## Commits
 
-- [COS-20] CilicoOS Flutter + FinanceOS sintético em QA (P0) (#35) (`f6fdb18`)
+- [CIL-304] FinanceOS: percentual por categoria em Despesas por categoria (#36) (`6caeacb`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:69c4183a53340b6c943233bdbd02e6f3328c447352b62ee88452288d508d661b`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:c490e7965263cea5338655caeee008f3158954e0e82af4d50989392557a29248`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:d2892fbda5521d227721af3d3c9e7594e070ddfb0f04fd28d87cbaf285d1f321`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:552c94462a0d7e2b44184a29abbb2233b581a87572faa24d19c8397284503cc1`
