@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 10)
+# CilicoOS v0.1.0 (QA sequence 11)
 
-- Revision: `6caeacbccb5e77ae20de19fd24acd64c033066fa`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49383643572
-- Since: `f6fdb1837cd4e6a2517704b70c931f819ded4445`
+- Revision: `4c61bf018df096ad68a7656c14cb287b8c706d20`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49413347838
+- Since: `6caeacbccb5e77ae20de19fd24acd64c033066fa`
 
 ## Pull requests
 
@@ -10,9 +10,9 @@
 
 ## Commits
 
-- [CIL-304] FinanceOS: percentual por categoria em Despesas por categoria (#36) (`6caeacb`)
+- [CIL-308] FinanceOS: API aceita ?month e dataset sintético de 3 meses (#41) (`4c61bf0`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:d2892fbda5521d227721af3d3c9e7594e070ddfb0f04fd28d87cbaf285d1f321`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:552c94462a0d7e2b44184a29abbb2233b581a87572faa24d19c8397284503cc1`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:1bb0ee5391237bfce3aef2276f7f24f3ad40195b924915fb0ff4ffc6731f5a00`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:6ae5b24ff1709ac9f29d62ae6cea84b71736eb6cfa627e5203332d3d26e539dc`
