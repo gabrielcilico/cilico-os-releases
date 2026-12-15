@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 15)
+# CilicoOS v0.1.0 (QA sequence 16)
 
-- Revision: `a74f556ba8b8babcb311b9db3273e7dac0334cb0`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49557943410
-- Since: `0b6053d02b3b0aac9c214bb766affdd062aca49b`
+- Revision: `f28879dcef184174a82531d5207b218478efe817`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49601080714
+- Since: `a74f556ba8b8babcb311b9db3273e7dac0334cb0`
 
 ## Pull requests
 
@@ -10,9 +10,9 @@
 
 ## Commits
 
-- [CIL-338] API: GET /v1/me 200 com o dono identificado (Cloudflare Access, ADR-019) (#39) (`a74f556`)
+- [CIL-442] FinanceOS: persistência Postgres das contas, categorias e transações com isolamento por titular (#58) (`f28879d`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:9d6acecd8603c8fe3d693c2880acc040590dd72fcce765b46d6a09e3850545e8`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:24f6b67adc8228b042933f9cb5c7855a3805ab901e143401e3c336fb87b23d48`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:f2dd4aa82a17c26112fe515137d114672fdc622ac1d5eee7013e187e6a7afe8f`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:781a5bca1f55a6847a000f5faca0b57e7f15e445fed468b7370ba407ce36cc70`
