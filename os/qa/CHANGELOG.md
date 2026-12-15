@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 18)
+# CilicoOS v0.1.0 (QA sequence 19)
 
-- Revision: `5ba6ec4436f91f48c8ac4068e1e9bfb441b12615`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49646014196
-- Since: `d26af99e99397ff9ffbcb6c6b2989081b4455688`
+- Revision: `7ddcb81c83977a6bb4558a1049498f4e3834d1c2`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49651845904
+- Since: `5ba6ec4436f91f48c8ac4068e1e9bfb441b12615`
 
 ## Pull requests
 
@@ -10,10 +10,9 @@
 
 ## Commits
 
-- [CIL-521] FinanceOS: transações do mês agrupadas por dia, com filtro por tipo e categoria (r2) (#69) (`5ba6ec4`)
-- [CIL-525] Pluggy connections per owner with idempotent sync (#66) (`e70b2f7`)
+- [CIL-338] API: aceita o team domain do Access com sufixo (QA não sobe desde o #39) (#70) (`7ddcb81`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:d8b6654eb40b2bfa0a0945ff9858bdd8b08eab80d621b32f76172679638a6ef1`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:6e1be5c3d685a0c5547f7ac4884a119c6ba9f91bb2dea14c3b41fc13769e2fe7`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:4f49d1d89623378d826a75eae7789e4e14c4f622f36ce3c289aaeb1a0a2ea81b`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:2fc00cb14fe3c5914325c0ec599ab40d66b100f2321b52aa922bba9e0e21b12b`
