@@ -1,8 +1,8 @@
-# CilicoOS v0.1.0 (QA sequence 13)
+# CilicoOS v0.1.0 (QA sequence 14)
 
-- Revision: `e24c9f11eb771859813c4d5e717ef307cd555801`
-- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49535679305
-- Since: `f53344229b9b27ff1b66406760129b2b3d35f195`
+- Revision: `0b6053d02b3b0aac9c214bb766affdd062aca49b`
+- Source: `gabrielcilico/cilico-os-mirror` `release/v0.1.0`, run 49555763281
+- Since: `e24c9f11eb771859813c4d5e717ef307cd555801`
 
 ## Pull requests
 
@@ -10,9 +10,9 @@
 
 ## Commits
 
-- [CIL-483] FinanceOS: artefatos do ciclo de descoberta (#51) (`e24c9f1`)
+- [CIL-311] FinanceOS: troca de mês sem piscar e redesenho do shell (#55) (`0b6053d`)
 
 ## Images
 
-- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:caa572cf56b78c94616bdb8307958ab146041dce0e3b9936d1540d1ed54a4165`
-- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:b68add0673142c9a647fdce9fa852457401fd32ac3d6e797ab7758fbfc6a2023`
+- api: `ghcr.io/gabrielcilico/cilico-os-api@sha256:1844f27342b2ccad39b208d2a894e5f48723544931c834987e57616af197dd0d`
+- web: `ghcr.io/gabrielcilico/cilico-os-web@sha256:84af488fdaa7244d6dbe3134239fd2f0d62e8b18aeed4ed5a694a13d9dbd7a1d`
